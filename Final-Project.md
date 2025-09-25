@@ -1,5 +1,6 @@
 # Overview
-
+Raspberry Pi based 3D printer server. Goals:
+- Send Gcode from a client device to a TCP/IP server running on the Pi.
 # Target Build System
 Yacto
 # Hardware Platform
