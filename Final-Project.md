@@ -17,5 +17,6 @@ OpenCV
 # New Content
 # Shared Material
 # Source Code Organization
+All source code can be found in the [final project repository](https://github.com/cu-ecen-aeld/final-project-Chizxsy)
 # Schedule Page
-Please see the schedule here
+Please see the schedule [here](https://github.com/cu-ecen-aeld/final-project-Chizxsy/wiki/Final-Project-Timeline)
