@@ -7,8 +7,8 @@ Raspberry Pi based 3D printer server. This project combines many different facet
 # Target Build System
 Yacto
 # Hardware Platform
-Raspberry Pi 3b+
-Printrboard G2 (atmel atsam3x8ea)
+- Raspberry Pi 3b+
+- Printrboard G2 (atmel atsam3x8ea)
 # Open Source Projects Used
 OpenCV
 # New Content
