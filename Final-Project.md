@@ -7,10 +7,8 @@ Goals:
 
 Diagram:
 
-RPi 3b+ -------- USB Cable -------> Prusa
--
--
-------> Client device
+client device <--- TCP/IP ---> RPi 3b+ <--- USB Cable ---> Prusa
+
 
 # Target Build System
 Buildroot
