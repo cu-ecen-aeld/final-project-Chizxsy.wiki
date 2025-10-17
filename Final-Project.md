@@ -8,9 +8,9 @@ Goals:
 Diagram:
 
 RPi 3b+ -------- USB Cable -------> Prusa
-
-Client device
-
+-
+-
+------> Client device
 
 # Target Build System
 Buildroot
@@ -18,13 +18,17 @@ Buildroot
 - Raspberry Pi 3b+
 - Printrboard G2 (atmel atsam3x8ea)
 # Open Source Projects Used
+- None
 
 # New Content
+- Termios / Teletypewriter (TTY)
+
 # Previously Discussed Content
 - Sockets
 - Device Drivers
 - System Calls
 - IOCTL
+- Select
 # Shared Material
 # Source Code Organization
 This is a solo project. All source code can be found in the [final project repository](https://github.com/cu-ecen-aeld/final-project-Chizxsy)
