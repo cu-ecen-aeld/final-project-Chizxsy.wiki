@@ -1,9 +1,17 @@
 # Overview
 Raspberry Pi based 3D printer server. This project combines many different elements of our coursework to send Gcode commands and files to a 3d printer via sockets and USB. In order to update this printer and bring it into the 'modern' era, it will need to send image data back to the client to monitor print status. 
 
- Goals:
+Goals:
 - Send Gcode from a client device running JS to a TCP/IP server in C/C++ running on the Pi.
 - Send image data back to the client to monitor prints.
+
+Diagram:
+
+RPi 3b+ -------- USB Cable -------> Prusa
+
+Client device
+
+
 # Target Build System
 Buildroot
 # Hardware Platform
