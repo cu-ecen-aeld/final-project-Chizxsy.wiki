@@ -7,7 +7,7 @@ Goals:
 
 Diagram:
 
-**Client device** <--- TCP/IP ---> **RPi 3b+** <--- USB Cable ---> **Prusa**
+**Client device** <--- _TCP/IP_ ---> **RPi 3b+** <--- _USB Cable_ ---> **Prusa**
 
 
 # Target Build System
