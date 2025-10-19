@@ -2,7 +2,7 @@
 Welcome to the submission page for the Advanced Linux Embedded Systems course. This solo project involved creating Buildroot recipes and using the Raspberry Pi .config, in addition to implementing the drivers required to send data to and from a 3D printer.
 
 # Video
-Video link: Will upload once finished.
+Video link: [Demo Video](https://youtu.be/iY6ORxbROTU)
 
 # Challenges
 There were many challenges throughout this project. My first goal was to capture data that the printer transmits using screen and try to replicate that on the Raspberry Pi.
